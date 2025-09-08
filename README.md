@@ -1,2 +1,2 @@
 # linux-class
-Learning Linux commands on CLOI on CodeSpace
+Learning Linux commands on CLI on CodeSpace
